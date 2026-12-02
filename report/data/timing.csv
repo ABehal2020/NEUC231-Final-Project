@@ -1,0 +1,7 @@
+stage,median_ms,p99_ms,max_ms
+features,0.321,0.822,7.219
+ridge,0.011,0.027,0.204
+gru,1.032,2.06,15.296
+ridge loop,0.332,0.847,7.245
+GRU loop,1.345,2.768,15.757
+actuator,0.006,,

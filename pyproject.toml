@@ -1,0 +1,16 @@
+[project]
+name = "ecog-finger-flexion"
+version = "1.0.0"
+description = "Linear and neural decoding of finger flexion from ECoG"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "jupyterlab==4.5.5",
+    "matplotlib==3.10.8",
+    "numpy==2.4.2",
+    "pandas==3.0.1",
+    "scipy==1.17.1",
+    "torch==2.10.0",
+]
+
+[tool.ruff]
+line-length = 100
