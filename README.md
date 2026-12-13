@@ -4,6 +4,7 @@
 
 A gated recurrent unit (GRU) predicted held-out finger movements with a mean correlation of 0.596, compared with 0.555 for FingerFlex and 0.442 for ridge regression. Good predictions tracked individual finger movements. Some poor GRU predictions produced a full-sized movement on the wrong finger. We examine those examples, the frequencies and time lags used by the network, and the representation of individual fingers in its hidden state.
 
+![VirtualHand](report/figures/07_virtual_hand.gif)
 ## Run the report
 
 Install [Git LFS](https://git-lfs.com/) and [uv](https://docs.astral.sh/uv/), then run:
